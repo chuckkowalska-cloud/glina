@@ -1,0 +1,345 @@
+/* =========================================================
+   Страницы «Запись» и «Подтверждение» — сетка и компоненты Bootstrap 5
+   (здесь только оформление в фирменном стиле)
+   ========================================================= */
+
+.page-booking,
+.page-success {
+  background-color: var(--milk);
+}
+
+.booking__title {
+  margin-bottom: 32px;
+}
+
+/* ---------- Индикатор шагов ---------- */
+.booking-steps__item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 18px 8px 8px;
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--muted);
+  background-color: var(--white);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.booking-steps__num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  color: var(--graphite);
+  background-color: var(--sand);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.booking-steps__item.is-done {
+  color: var(--graphite);
+}
+
+.booking-steps__item.is-done .booking-steps__num {
+  color: var(--white);
+  background-color: var(--clay);
+}
+
+/* ---------- Блоки формы ---------- */
+.booking-card {
+  padding: 32px;
+  border-radius: var(--radius);
+  background-color: var(--white);
+}
+
+.booking-card__legend {
+  margin-bottom: 20px;
+  font-family: var(--font-head);
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.booking .form-label {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.booking .form-control,
+.booking .form-select {
+  border: 1px solid #d8cbbd;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-text);
+  background-color: var(--white);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.booking .form-control:hover,
+.booking .form-select:hover {
+  border-color: var(--clay);
+}
+
+.booking .form-control:focus,
+.booking .form-select:focus {
+  border-color: var(--clay);
+  box-shadow: 0 0 0 4px rgba(184, 87, 58, 0.18);
+}
+
+.booking .form-control.is-invalid,
+.booking .was-validated .form-control:invalid {
+  border-color: #b3261e;
+}
+
+.booking .form-check-input {
+  width: 1.3em;
+  height: 1.3em;
+  margin-top: 0.15em;
+  border-color: #c9b8a6;
+  cursor: pointer;
+}
+
+.booking .form-check-input:checked {
+  border-color: var(--clay);
+  background-color: var(--clay);
+}
+
+.booking .form-check-input:focus {
+  box-shadow: 0 0 0 4px rgba(184, 87, 58, 0.18);
+}
+
+.booking .form-check-label a {
+  color: var(--clay);
+}
+
+/* Счётчик участников */
+.counter__btn {
+  width: 52px;
+  border: 1px solid #d8cbbd;
+  font-size: 22px;
+  color: var(--graphite);
+  background-color: var(--milk);
+}
+
+.counter__btn:hover {
+  color: var(--white);
+  background-color: var(--clay);
+  border-color: var(--clay);
+}
+
+.counter__btn:active {
+  background-color: var(--clay-dark);
+}
+
+.counter .form-control {
+  border-radius: 0;
+}
+
+.counter .counter__btn:first-child {
+  border-radius: var(--radius-sm) 0 0 var(--radius-sm);
+}
+
+.counter .counter__btn:nth-child(3) {
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+}
+
+/* Кнопки выбора времени */
+.time-btn {
+  min-width: 96px;
+  padding: 10px 18px;
+  border: 1px solid #d8cbbd;
+  border-radius: 999px;
+  font-weight: 600;
+  color: var(--graphite);
+  background-color: var(--white);
+}
+
+.time-btn:hover {
+  border-color: var(--clay);
+  color: var(--clay);
+}
+
+.btn-check:checked + .time-btn {
+  color: var(--white);
+  background-color: var(--clay);
+  border-color: var(--clay);
+}
+
+.btn-check:focus-visible + .time-btn {
+  box-shadow: 0 0 0 4px rgba(184, 87, 58, 0.25);
+}
+
+.time-btn:active {
+  transform: scale(0.96);
+}
+
+.was-validated .time-feedback.is-shown {
+  display: block;
+}
+
+/* ---------- Итог ---------- */
+.summary {
+  top: 110px;
+  border-radius: var(--radius);
+  background-color: var(--graphite);
+  color: var(--milk);
+}
+
+.site .summary__title {
+  font-size: 34px;
+  color: var(--milk);
+}
+
+.summary__list {
+  margin: 20px 0;
+}
+
+.summary__list dt {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--sage);
+}
+
+.summary__list dd {
+  margin-bottom: 14px;
+  font-size: 17px;
+}
+
+.summary__total {
+  padding: 18px 0;
+  border-top: 1px solid rgba(245, 238, 230, 0.2);
+}
+
+.summary__total strong {
+  font-family: var(--font-head);
+  font-size: 40px;
+}
+
+.summary__note {
+  font-size: 14px;
+  color: rgba(245, 238, 230, 0.65);
+}
+
+.summary .btn-g--ghost,
+.site .summary a.btn-g--ghost {
+  color: var(--milk);
+  border-color: rgba(245, 238, 230, 0.5);
+}
+
+.summary .btn-g--ghost:hover {
+  color: var(--graphite);
+  background-color: var(--milk);
+}
+
+.site .summary a.btn-g--ghost:hover {
+  color: var(--graphite);
+}
+
+/* ---------- Окно правил ---------- */
+.rules {
+  border: 0;
+  border-radius: var(--radius);
+}
+
+.rules .modal-header,
+.rules .modal-body,
+.rules .modal-footer {
+  padding-left: 32px;
+  padding-right: 32px;
+}
+
+.rules li {
+  margin-bottom: 8px;
+}
+
+/* ---------- Страница подтверждения ---------- */
+.success {
+  padding: 70px 0 110px;
+}
+
+.success__card {
+  border: 0;
+  border-radius: var(--radius);
+  background-color: var(--white);
+  overflow: hidden;
+}
+
+.success__icon {
+  width: 120px;
+  height: 120px;
+}
+
+.success__icon circle {
+  stroke-dasharray: 340;
+  stroke-dashoffset: 340;
+  animation: draw 1s var(--ease) 0.4s forwards;
+}
+
+.success__icon path {
+  stroke-dasharray: 80;
+  stroke-dashoffset: 80;
+  animation: draw 0.6s var(--ease) 1.2s forwards;
+}
+
+@keyframes draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.success__number {
+  display: inline-block;
+  padding: 8px 20px;
+  border-radius: 999px;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--clay);
+  background-color: var(--milk);
+}
+
+.success__details {
+  margin: 0;
+  border-radius: var(--radius-sm);
+  background-color: var(--milk);
+}
+
+.success__details dt {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.success__details dd {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.success__aside {
+  height: 100%;
+  padding: 40px;
+  color: var(--milk);
+  background-color: var(--graphite);
+}
+
+.site .success__aside h2 {
+  font-size: 32px;
+  color: var(--milk);
+}
+
+.success__aside li {
+  margin-bottom: 10px;
+}
+
+.success__aside a {
+  color: #e7a48c;
+}
+
+@media (max-width: 575px) {
+  .booking-card {
+    padding: 24px 18px;
+  }
+}
