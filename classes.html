@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Мастер-классы по керамике — студия «Глина»</title>
+  <meta name="description" content="Каталог мастер-классов студии «Глина»: гончарный круг, ручная лепка, роспись, занятия для детей и пар, курс «Гончар с нуля».">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="css/fonts/manrope-cyrillic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/classes.css">
+</head>
+<body class="site page-classes">
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__wheel">
+      <div class="loader__pot"></div>
+      <div class="loader__disc"></div>
+    </div>
+    <p class="loader__text">Замешиваем глину…</p>
+  </div>
+  <header class="header" id="top">
+    <div class="container-g header__inner">
+      <a class="logo" href="index.html" aria-label="Студия керамики «Глина», на главную">
+        <img class="logo__mark" src="img/logo.svg" alt="" width="44" height="44">
+        <span class="logo__text">Глина</span>
+      </a>
+      <nav class="nav" aria-label="Основное меню">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Главная</a></li>
+          <li><a class="nav__link is-active" href="classes.html" aria-current="page">Мастер-классы</a></li>
+          <li><a class="nav__link" href="about.html">О студии</a></li>
+          <li><a class="nav__link" href="about.html#contacts">Контакты</a></li>
+        </ul>
+        <a class="btn-g" href="booking.html">Записаться</a>
+      </nav>
+      <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container-g page-hero__grid">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+          <a href="index.html">Главная</a> <span aria-hidden="true">/</span> <span>Мастер-классы</span>
+        </nav>
+        <h1 class="page-hero__title">Мастер-классы</h1>
+        <p class="page-hero__text lead-text">Шесть форматов для разного настроения: от спокойной лепки руками до вечера за гончарным кругом вдвоём. Всё включено, опыт не нужен.</p>
+      </div>
+    </section>
+
+    <section class="catalog" id="catalog">
+      <div class="container-g">
+        <h2 class="visually-hidden-g">Каталог мастер-классов</h2>
+        <div class="filters" role="group" aria-label="Фильтр мастер-классов">
+          <button class="filter is-active" type="button" data-filter="all">Все</button>
+          <button class="filter" type="button" data-filter="beginners">Новичкам</button>
+          <button class="filter" type="button" data-filter="wheel">Гончарный круг</button>
+          <button class="filter" type="button" data-filter="hand">Ручная лепка</button>
+          <button class="filter" type="button" data-filter="glaze">Роспись</button>
+          <button class="filter" type="button" data-filter="together">Для двоих</button>
+          <button class="filter" type="button" data-filter="kids">Детям</button>
+          <button class="filter" type="button" data-filter="course">Курсы</button>
+        </div>
+        <p class="catalog__empty" hidden>В этой категории пока нет занятий.</p>
+        <div class="catalog__grid">
+          <article class="card reveal" data-category="wheel beginners">
+            <div class="card__media">
+              <img src="img/classes/first-wheel.jpg" alt="Ученица вытягивает стенки чаши на гончарном круге" width="440" height="330" loading="lazy">
+              <span class="card__badge">Хит</span>
+            </div>
+            <div class="card__body">
+              <span class="card__tag">Гончарный круг</span>
+              <h3 class="card__title">Первый круг</h3>
+              <p class="card__text">Знакомство с кругом с нуля: центровка, пиала или кружка.</p>
+              <ul class="card__meta">
+                <li>2,5 ч</li>
+                <li>до 6 чел.</li>
+              </ul>
+              <div class="card__footer">
+                <span class="card__price">3 500 ₽</span>
+                <button class="card__more" type="button" data-open="first-wheel">Подробнее</button>
+              </div>
+              <a class="btn-g card__btn" href="booking.html?class=first-wheel">Записаться</a>
+            </div>
+          </article>
+          <article class="card reveal" data-category="hand beginners">
+            <div class="card__media">
+              <img src="img/classes/hand-building.jpg" alt="Руки в глине лепят изделие без круга" width="440" height="330" loading="lazy">
+            </div>
+            <div class="card__body">
+              <span class="card__tag">Ручная лепка</span>
+              <h3 class="card__title">Лепка руками</h3>
+              <p class="card__text">Тарелки и вазы из пласта и жгутов без гончарного круга.</p>
+              <ul class="card__meta">
+                <li>3 ч</li>
+                <li>до 8 чел.</li>
+              </ul>
+              <div class="card__footer">
+                <span class="card__price">3 000 ₽</span>
+                <button class="card__more" type="button" data-open="hand-building">Подробнее</button>
+              </div>
+              <a class="btn-g card__btn" href="booking.html?class=hand-building">Записаться</a>
+            </div>
+          </article>
+          <article class="card reveal" data-category="wheel together">
+            <div class="card__media">
+              <img src="img/classes/couple.jpg" alt="Две пары рук работают за одним гончарным кругом" width="440" height="330" loading="lazy">
+            </div>
+            <div class="card__body">
+              <span class="card__tag">Для двоих</span>
+              <h3 class="card__title">Свидание на круге</h3>
+              <p class="card__text">Вечер за одним кругом на двоих, парные чашки на память.</p>
+              <ul class="card__meta">
+                <li>2 ч</li>
+                <li>пары</li>
+              </ul>
+              <div class="card__footer">
+                <span class="card__price">3 450 ₽ / чел.</span>
+                <button class="card__more" type="button" data-open="date">Подробнее</button>
+              </div>
+              <a class="btn-g card__btn" href="booking.html?class=date">Записаться</a>
+            </div>
+          </article>
+          <article class="card reveal" data-category="glaze beginners">
+            <div class="card__media">
+              <img src="img/classes/glaze.jpg" alt="Кисть наносит глазурь на керамическую чашку" width="440" height="330" loading="lazy">
+            </div>
+            <div class="card__body">
+              <span class="card__tag">Роспись</span>
+              <h3 class="card__title">Роспись и глазурь</h3>
+              <p class="card__text">Распишите готовую посуду ангобами и глазурями.</p>
+              <ul class="card__meta">
+                <li>2 ч</li>
+                <li>до 8 чел.</li>
+              </ul>
+              <div class="card__footer">
+                <span class="card__price">2 500 ₽</span>
+                <button class="card__more" type="button" data-open="glaze">Подробнее</button>
+              </div>
+              <a class="btn-g card__btn" href="booking.html?class=glaze">Записаться</a>
+            </div>
+          </article>
+          <article class="card reveal" data-category="kids">
+            <div class="card__media">
+              <img src="img/classes/kids.jpg" alt="Ребёнок лепит миску из глины" width="440" height="330" loading="lazy">
+            </div>
+            <div class="card__body">
+              <span class="card__tag">Детям 7–12 лет</span>
+              <h3 class="card__title">Маленький гончар</h3>
+              <p class="card__text">Лепка и круг для детей, миска или фигурка.</p>
+              <ul class="card__meta">
+                <li>1,5 ч</li>
+                <li>до 6 детей</li>
+              </ul>
+              <div class="card__footer">
+                <span class="card__price">2 200 ₽</span>
+                <button class="card__more" type="button" data-open="kids">Подробнее</button>
+              </div>
+              <a class="btn-g card__btn" href="booking.html?class=kids">Записаться</a>
+            </div>
+          </article>
+          <article class="card reveal" data-category="wheel course">
+            <div class="card__media">
+              <img src="img/classes/course.jpg" alt="Готовые изделия учеников курса" width="440" height="330" loading="lazy">
+              <span class="card__badge">Курс</span>
+            </div>
+            <div class="card__body">
+              <span class="card__tag">Курс</span>
+              <h3 class="card__title">Гончар с нуля</h3>
+              <p class="card__text">8 занятий: от центровки до кружек с ручками и глазури.</p>
+              <ul class="card__meta">
+                <li>8 × 3 ч</li>
+                <li>до 6 чел.</li>
+              </ul>
+              <div class="card__footer">
+                <span class="card__price">24 000 ₽</span>
+                <button class="card__more" type="button" data-open="course">Подробнее</button>
+              </div>
+              <a class="btn-g card__btn" href="booking.html?class=course">Записаться</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq">
+      <div class="container-g faq__grid">
+        <div class="faq__head">
+          <span class="eyebrow">Вопросы</span>
+          <h2>Частые вопросы</h2>
+          <p class="lead-text">Не нашли ответ? Позвоните нам: <a href="tel:+78125550123">+7 (812) 555-01-23</a></p>
+        </div>
+          <details class="faq__item reveal">
+            <summary>Нужен ли опыт?</summary>
+            <p>Нет. Все мастер-классы, кроме курса, рассчитаны на новичков, мастер показывает каждое движение.</p>
+          </details>
+          <details class="faq__item reveal">
+            <summary>Что надеть?</summary>
+            <p>Удобную одежду, которую не жалко испачкать. Фартук мы выдадим, а глина легко отстирывается.</p>
+          </details>
+          <details class="faq__item reveal">
+            <summary>Когда можно забрать изделие?</summary>
+            <p>Через 14 дней: изделие сохнет, проходит два обжига и глазурование. Мы напишем, когда оно будет готово.</p>
+          </details>
+          <details class="faq__item reveal">
+            <summary>Можно ли перенести запись?</summary>
+            <p>Да, бесплатно, если предупредить нас не позднее чем за 24 часа до начала занятия.</p>
+          </details>
+          <details class="faq__item reveal">
+            <summary>Есть ли подарочные сертификаты?</summary>
+            <p>Да, на любой мастер-класс или сумму. Сертификат действует 6 месяцев.</p>
+          </details>
+          <details class="faq__item reveal">
+            <summary>Можно прийти с ребёнком?</summary>
+            <p>Для детей 7–12 лет есть отдельный мастер-класс «Маленький гончар». Подросткам от 13 лет можно на взрослые занятия.</p>
+          </details>
+      </div>
+    </section>
+
+    <section class="gift">
+      <div class="container-g gift__grid reveal">
+        <div class="gift__text">
+          <span class="eyebrow">Подарок</span>
+          <h2>Сертификат на мастер-класс</h2>
+          <p>Лучший подарок для того, кто «всё уже имеет»: впечатления и чашка, сделанная своими руками.</p>
+          <a class="btn-g" href="booking.html?class=first-wheel">Записаться в подарок</a>
+        </div>
+        <img class="gift__img" src="img/gift.jpg" alt="Роспись керамической чашки кистью" width="560" height="400" loading="lazy">
+      </div>
+    </section>
+  </main>
+
+  <!-- Pop-up с подробным описанием мастер-класса -->
+  <div class="modal-g" id="class-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-g__box">
+      <button class="modal-g__close" type="button" aria-label="Закрыть окно">×</button>
+      <div class="modal-class">
+        <img class="modal-class__img" src="img/classes/first-wheel.jpg" alt="" width="440" height="560">
+        <div class="modal-class__body">
+          <span class="card__tag" id="modal-tag">Гончарный круг</span>
+          <h2 class="modal-class__title" id="modal-title">Первый круг</h2>
+          <p id="modal-text">Описание мастер-класса.</p>
+          <ul class="modal-class__facts">
+            <li><span>Длительность</span><strong id="modal-duration">2,5 часа</strong></li>
+            <li><span>Группа</span><strong id="modal-group">до 6 человек</strong></li>
+            <li><span>Стоимость</span><strong id="modal-price">3 500 ₽</strong></li>
+          </ul>
+          <p class="modal-class__subtitle">Что входит</p>
+          <ul class="modal-class__includes" id="modal-includes"><li>Глина и фартук</li></ul>
+          <a class="btn-g" id="modal-book" href="booking.html">Записаться на этот мастер-класс <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container-g">
+      <div class="footer__top">
+        <div>
+          <a class="logo" href="index.html" aria-label="На главную">
+            <img class="logo__mark" src="img/logo.svg" alt="" width="44" height="44">
+            <span class="logo__text">Глина</span>
+          </a>
+          <p class="footer__about">Студия керамики в центре Петербурга. Учим работать на гончарном круге с нуля с 2019 года.</p>
+        </div>
+        <div>
+          <p class="footer__title">Разделы</p>
+          <ul class="footer__list">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="classes.html">Мастер-классы</a></li>
+            <li><a href="about.html">О студии</a></li>
+            <li><a href="booking.html">Запись</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__title">Контакты</p>
+          <ul class="footer__list">
+            <li>Санкт-Петербург, ул. Гончарная, 12</li>
+            <li><a href="tel:+78125550123">+7 (812) 555-01-23</a></li>
+            <li><a href="mailto:hello@glina-studio.ru">hello@glina-studio.ru</a></li>
+            <li>Ежедневно 10:00–22:00</li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__title">Мы в соцсетях</p>
+          <div class="socials">
+            <a class="social" href="https://vk.com/" target="_blank" rel="noopener" aria-label="ВКонтакте">VK</a>
+            <a class="social" href="https://t.me/" target="_blank" rel="noopener" aria-label="Telegram">TG</a>
+            <a class="social" href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube">YT</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 Студия керамики «Глина». Учебный проект, компания вымышленная.</p>
+        <a href="#top">Наверх ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/classes-data.js"></script>
+  <script src="js/classes.js"></script>
+</body>
+</html>

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>О студии и контакты — студия керамики «Глина»</title>
+  <meta name="description" content="История студии керамики «Глина», мастера, фотографии мастерской, адрес и контакты.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="css/fonts/manrope-cyrillic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/about.css">
+</head>
+<body class="site page-about">
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__wheel">
+      <div class="loader__pot"></div>
+      <div class="loader__disc"></div>
+    </div>
+    <p class="loader__text">Замешиваем глину…</p>
+  </div>
+  <header class="header" id="top">
+    <div class="container-g header__inner">
+      <a class="logo" href="index.html" aria-label="Студия керамики «Глина», на главную">
+        <img class="logo__mark" src="img/logo.svg" alt="" width="44" height="44">
+        <span class="logo__text">Глина</span>
+      </a>
+      <nav class="nav" aria-label="Основное меню">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Главная</a></li>
+          <li><a class="nav__link" href="classes.html">Мастер-классы</a></li>
+          <li><a class="nav__link is-active" href="about.html" aria-current="page">О студии</a></li>
+          <li><a class="nav__link" href="about.html#contacts">Контакты</a></li>
+        </ul>
+        <a class="btn-g" href="booking.html">Записаться</a>
+      </nav>
+      <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="about-hero">
+      <div class="container-g about-hero__grid">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+          <a href="index.html">Главная</a> <span aria-hidden="true">/</span> <span>О студии</span>
+        </nav>
+        <h1 class="about-hero__title">Мастерская, где <em>пахнет глиной</em> и чаем</h1>
+        <div class="about-hero__text">
+          <p class="lead-text">«Глина» появилась в 2019 году в старом доходном доме на Гончарной улице. Название улицы стало подсказкой: здесь когда-то жили гончары, а теперь снова крутятся круги.</p>
+          <a class="btn-g" href="classes.html">Смотреть мастер-классы</a>
+        </div>
+        <img class="about-hero__img" src="img/studio.jpg" alt="Мастерская студии: ученики за гончарными кругами" width="1340" height="560">
+      </div>
+    </section>
+
+    <section class="numbers" aria-label="Студия в цифрах">
+      <div class="container-g numbers__grid">
+        <div class="number reveal"><strong data-count="7">7</strong><span>лет работы</span></div>
+        <div class="number reveal"><strong data-count="1200">1200</strong><span>учеников</span></div>
+        <div class="number reveal"><strong data-count="8">8</strong><span>гончарных кругов</span></div>
+        <div class="number reveal"><strong data-count="3500">3500</strong><span>изделий обожжено</span></div>
+      </div>
+    </section>
+
+    <section class="section masters">
+      <div class="container-g">
+        <span class="eyebrow">Команда</span>
+        <h2>Наши мастера</h2>
+        <div class="masters__grid">
+          <article class="master reveal">
+            <img class="master__photo" src="img/masters/anna.jpg" alt="Анна Лебедева, Основатель, мастер гончарного круга" width="440" height="520" loading="lazy">
+            <h3 class="master__name">Анна Лебедева</h3>
+            <p class="master__role">Основатель, мастер гончарного круга</p>
+            <p class="master__text">12 лет работает с керамикой, выпускница Мухинки. Ведёт «Первый круг» и курс «Гончар с нуля».</p>
+          </article>
+          <article class="master reveal">
+            <img class="master__photo" src="img/masters/ilya.jpg" alt="Илья Морозов за работой" width="440" height="520" loading="lazy">
+            <h3 class="master__name">Илья Морозов</h3>
+            <p class="master__role">Мастер ручной лепки</p>
+            <p class="master__text">Делает посуду для петербургских ресторанов. Учит видеть форму в куске глины без круга.</p>
+          </article>
+          <article class="master reveal">
+            <img class="master__photo" src="img/masters/vera.jpg" alt="Вера Соколова с готовой чашей" width="440" height="520" loading="lazy">
+            <h3 class="master__name">Вера Соколова</h3>
+            <p class="master__role">Художник по глазурям</p>
+            <p class="master__text">Отвечает за роспись и обжиг, придумывает фирменные глазури студии. Ведёт детские занятия.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery-section">
+      <div class="container-g">
+        <span class="eyebrow">Галерея</span>
+        <h2>Жизнь мастерской</h2>
+        <div class="gallery">
+          <button class="gallery__item gallery__item--wide" type="button" data-full="img/gallery/g1.jpg" data-caption="Полки с готовыми изделиями после обжига">
+            <img src="img/gallery/g1.jpg" alt="Полки с готовыми изделиями после обжига" width="600" height="450" loading="lazy">
+          </button>
+          <button class="gallery__item" type="button" data-full="img/gallery/g2.jpg" data-caption="Мастер обтачивает кружку">
+            <img src="img/gallery/g2.jpg" alt="Мастер обтачивает кружку" width="600" height="450" loading="lazy">
+          </button>
+          <button class="gallery__item" type="button" data-full="img/gallery/g3.jpg" data-caption="Стружка глины после обточки чаши">
+            <img src="img/gallery/g3.jpg" alt="Стружка глины после обточки чаши" width="600" height="450" loading="lazy">
+          </button>
+          <button class="gallery__item gallery__item--tall" type="button" data-full="img/gallery/g4.jpg" data-caption="Руки мастера на гончарном круге">
+            <img src="img/gallery/g4.jpg" alt="Руки мастера на гончарном круге" width="600" height="450" loading="lazy">
+          </button>
+          <button class="gallery__item gallery__item--wide" type="button" data-full="img/gallery/g5.jpg" data-caption="Чаши после первого обжига">
+            <img src="img/gallery/g5.jpg" alt="Чаши после первого обжига" width="600" height="450" loading="lazy">
+          </button>
+          <button class="gallery__item" type="button" data-full="img/gallery/g6.jpg" data-caption="Печь для обжига керамики">
+            <img src="img/gallery/g6.jpg" alt="Печь для обжига керамики" width="600" height="450" loading="lazy">
+          </button>
+          <button class="gallery__item gallery__item--wide" type="button" data-full="img/gallery/g7.jpg" data-caption="Руки в глине крупным планом">
+            <img src="img/gallery/g7.jpg" alt="Руки в глине крупным планом" width="600" height="450" loading="lazy">
+          </button>
+          <button class="gallery__item" type="button" data-full="img/gallery/g8.jpg" data-caption="Набор тарелок ручной лепки">
+            <img src="img/gallery/g8.jpg" alt="Набор тарелок ручной лепки" width="600" height="450" loading="lazy">
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contacts" id="contacts">
+      <div class="container-g contacts__grid">
+        <div class="contacts__info">
+          <span class="eyebrow">Контакты</span>
+          <h2>Приходите в гости</h2>
+          <dl class="contacts__list">
+            <dt>Адрес</dt><dd>Санкт-Петербург, ул. Гончарная, 12, вход со двора, 2 этаж</dd>
+            <dt>Метро</dt><dd>«Площадь Восстания», 5 минут пешком</dd>
+            <dt>Телефон</dt><dd><a href="tel:+78125550123">+7 (812) 555-01-23</a></dd>
+            <dt>Почта</dt><dd><a href="mailto:hello@glina-studio.ru">hello@glina-studio.ru</a></dd>
+            <dt>Часы работы</dt><dd>Ежедневно с 10:00 до 22:00</dd>
+          </dl>
+          <a class="btn-g" href="booking.html">Записаться на занятие <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+        <div class="contacts__map">
+          <iframe src="https://yandex.ru/map-widget/v1/?ll=30.365%2C59.929&amp;z=16&amp;pt=30.365%2C59.929%2Cpm2rdl" title="Студия «Глина» на карте" loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pop-up галереи (лайтбокс) -->
+  <div class="modal-g lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр фотографии" hidden>
+    <div class="modal-g__box lightbox__box">
+      <button class="modal-g__close" type="button" aria-label="Закрыть фотографию">×</button>
+      <img class="lightbox__img" src="img/gallery/g1.jpg" alt="" width="1200" height="900">
+      <div class="lightbox__bar">
+        <button class="lightbox__arrow" type="button" data-dir="-1" aria-label="Предыдущее фото">←</button>
+        <p class="lightbox__caption">Подпись</p>
+        <button class="lightbox__arrow" type="button" data-dir="1" aria-label="Следующее фото">→</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container-g">
+      <div class="footer__top">
+        <div>
+          <a class="logo" href="index.html" aria-label="На главную">
+            <img class="logo__mark" src="img/logo.svg" alt="" width="44" height="44">
+            <span class="logo__text">Глина</span>
+          </a>
+          <p class="footer__about">Студия керамики в центре Петербурга. Учим работать на гончарном круге с нуля с 2019 года.</p>
+        </div>
+        <div>
+          <p class="footer__title">Разделы</p>
+          <ul class="footer__list">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="classes.html">Мастер-классы</a></li>
+            <li><a href="about.html">О студии</a></li>
+            <li><a href="booking.html">Запись</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__title">Контакты</p>
+          <ul class="footer__list">
+            <li>Санкт-Петербург, ул. Гончарная, 12</li>
+            <li><a href="tel:+78125550123">+7 (812) 555-01-23</a></li>
+            <li><a href="mailto:hello@glina-studio.ru">hello@glina-studio.ru</a></li>
+            <li>Ежедневно 10:00–22:00</li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__title">Мы в соцсетях</p>
+          <div class="socials">
+            <a class="social" href="https://vk.com/" target="_blank" rel="noopener" aria-label="ВКонтакте">VK</a>
+            <a class="social" href="https://t.me/" target="_blank" rel="noopener" aria-label="Telegram">TG</a>
+            <a class="social" href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube">YT</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 Студия керамики «Глина». Учебный проект, компания вымышленная.</p>
+        <a href="#top">Наверх ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/about.js"></script>
+</body>
+</html>

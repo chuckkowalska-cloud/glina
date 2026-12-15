@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Запись на мастер-класс — студия керамики «Глина»</title>
+  <meta name="description" content="Онлайн-запись на мастер-класс в студии керамики «Глина»: выберите занятие, дату, время и оставьте контакты.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="css/fonts/manrope-cyrillic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/booking.css">
+</head>
+<body class="site page-booking">
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__wheel">
+      <div class="loader__pot"></div>
+      <div class="loader__disc"></div>
+    </div>
+    <p class="loader__text">Замешиваем глину…</p>
+  </div>
+  <header class="header" id="top">
+    <div class="container-g header__inner">
+      <a class="logo" href="index.html" aria-label="Студия керамики «Глина», на главную">
+        <img class="logo__mark" src="img/logo.svg" alt="" width="44" height="44">
+        <span class="logo__text">Глина</span>
+      </a>
+      <nav class="nav" aria-label="Основное меню">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Главная</a></li>
+          <li><a class="nav__link" href="classes.html">Мастер-классы</a></li>
+          <li><a class="nav__link" href="about.html">О студии</a></li>
+          <li><a class="nav__link" href="about.html#contacts">Контакты</a></li>
+        </ul>
+        <a class="btn-g" href="booking.html">Записаться</a>
+      </nav>
+      <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="booking py-5">
+    <div class="container-g">
+      <nav class="breadcrumbs mb-3" aria-label="Хлебные крошки">
+        <a href="index.html">Главная</a> <span aria-hidden="true">/</span>
+        <a href="classes.html">Мастер-классы</a> <span aria-hidden="true">/</span>
+        <span>Запись</span>
+      </nav>
+      <h1 class="booking__title">Запись на мастер-класс</h1>
+
+      <!-- Шаги записи -->
+      <ol class="booking-steps list-unstyled d-flex flex-wrap gap-3 mb-5">
+        <li class="booking-steps__item is-done" data-step="1"><span class="booking-steps__num">1</span> Мастер-класс</li>
+        <li class="booking-steps__item" data-step="2"><span class="booking-steps__num">2</span> Дата и время</li>
+        <li class="booking-steps__item" data-step="3"><span class="booking-steps__num">3</span> Контакты</li>
+        <li class="booking-steps__item" data-step="4"><span class="booking-steps__num">4</span> Подтверждение</li>
+      </ol>
+
+      <form class="needs-validation" id="booking-form" action="success.html" method="get" novalidate>
+        <div class="row g-4">
+          <div class="col-lg-8">
+
+            <!-- Шаг 1 -->
+            <fieldset class="booking-card mb-4">
+              <legend class="booking-card__legend">1. Мастер-класс</legend>
+              <div class="row g-3">
+                <div class="col-md-8">
+                  <label class="form-label" for="class-select">Выберите мастер-класс</label>
+                  <select class="form-select form-select-lg" id="class-select" name="class" required>
+                    <option value="" selected disabled>Не выбран</option>
+                    <option value="first-wheel">Первый круг — 3 500 ₽</option>
+                    <option value="hand-building">Лепка руками — 3 000 ₽</option>
+                    <option value="date">Свидание на круге — 3 450 ₽ с человека</option>
+                    <option value="glaze">Роспись и глазурь — 2 500 ₽</option>
+                    <option value="kids">Маленький гончар — 2 200 ₽</option>
+                    <option value="course">Гончар с нуля (курс) — 24 000 ₽</option>
+                  </select>
+                  <div class="invalid-feedback">Выберите мастер-класс из списка.</div>
+                </div>
+                <div class="col-md-4">
+                  <label class="form-label" for="people">Участников</label>
+                  <div class="input-group input-group-lg counter">
+                    <button class="btn counter__btn" type="button" data-step-btn="-1" aria-label="Уменьшить">−</button>
+                    <input class="form-control text-center" type="number" id="people" name="people" value="1" min="1" max="6" required>
+                    <button class="btn counter__btn" type="button" data-step-btn="1" aria-label="Увеличить">+</button>
+                    <div class="invalid-feedback">От 1 до 6 участников.</div>
+                  </div>
+                </div>
+              </div>
+            </fieldset>
+
+            <!-- Шаг 2 -->
+            <fieldset class="booking-card mb-4">
+              <legend class="booking-card__legend">2. Дата и время</legend>
+              <div class="row g-3">
+                <div class="col-md-5">
+                  <label class="form-label" for="date">Дата занятия</label>
+                  <input class="form-control form-control-lg" type="date" id="date" name="date" required>
+                  <div class="invalid-feedback">Выберите дату не раньше завтрашнего дня.</div>
+                </div>
+                <div class="col-md-7">
+                  <span class="form-label d-block" id="time-label">Время начала</span>
+                  <div class="d-flex flex-wrap gap-2" role="radiogroup" aria-labelledby="time-label">
+                    <input class="btn-check" type="radio" name="time" id="time-11" value="11:00" required>
+                    <label class="btn time-btn" for="time-11">11:00</label>
+                    <input class="btn-check" type="radio" name="time" id="time-15" value="15:00">
+                    <label class="btn time-btn" for="time-15">15:00</label>
+                    <input class="btn-check" type="radio" name="time" id="time-19" value="19:00">
+                    <label class="btn time-btn" for="time-19">19:00</label>
+                  </div>
+                  <div class="invalid-feedback time-feedback">Выберите время начала.</div>
+                </div>
+              </div>
+            </fieldset>
+
+            <!-- Шаг 3 -->
+            <fieldset class="booking-card mb-4">
+              <legend class="booking-card__legend">3. Контактные данные</legend>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label" for="name">Имя и фамилия</label>
+                  <input class="form-control form-control-lg" type="text" id="name" name="name" placeholder="Анна Смирнова" autocomplete="name" minlength="2" required>
+                  <div class="invalid-feedback">Введите имя, хотя бы 2 буквы.</div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="phone">Телефон</label>
+                  <input class="form-control form-control-lg" type="tel" id="phone" name="phone" placeholder="+7 (900) 000-00-00" autocomplete="tel" pattern="^\+?[0-9\s\-\(\)]{10,18}$" required>
+                  <div class="invalid-feedback">Введите телефон в формате +7 (900) 000-00-00.</div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="email">Электронная почта</label>
+                  <input class="form-control form-control-lg" type="email" id="email" name="email" placeholder="anna@mail.ru" autocomplete="email" required>
+                  <div class="invalid-feedback">Введите корректный адрес почты.</div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="source">Как вы о нас узнали?</label>
+                  <select class="form-select form-select-lg" id="source" name="source">
+                    <option value="">Не важно</option>
+                    <option value="friends">От друзей</option>
+                    <option value="social">Из соцсетей</option>
+                    <option value="maps">Из карт</option>
+                    <option value="gift">Получил сертификат</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="comment">Комментарий <span class="text-secondary">(необязательно)</span></label>
+                  <textarea class="form-control" id="comment" name="comment" rows="3" maxlength="500" placeholder="Например: хочу сделать кружку в подарок маме"></textarea>
+                </div>
+                <div class="col-12">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="agree" name="agree" required>
+                    <label class="form-check-label" for="agree">Я согласен(на) с <a href="#rules" data-bs-toggle="modal" data-bs-target="#rules">правилами студии</a> и обработкой персональных данных</label>
+                    <div class="invalid-feedback">Без согласия мы не сможем оформить запись.</div>
+                  </div>
+                  <div class="form-check mt-2">
+                    <input class="form-check-input" type="checkbox" id="news" name="news">
+                    <label class="form-check-label" for="news">Хочу получать письма о новых мастер-классах</label>
+                  </div>
+                </div>
+              </div>
+            </fieldset>
+          </div>
+
+          <!-- Итог заказа -->
+          <div class="col-lg-4">
+            <aside class="summary card border-0 sticky-lg-top">
+              <div class="card-body p-4">
+                <h2 class="summary__title">Ваша запись</h2>
+                <dl class="summary__list">
+                  <dt>Мастер-класс</dt><dd id="sum-class">не выбран</dd>
+                  <dt>Дата и время</dt><dd id="sum-date">не выбраны</dd>
+                  <dt>Участников</dt><dd id="sum-people">1</dd>
+                </dl>
+                <div class="summary__total d-flex justify-content-between align-items-baseline">
+                  <span>Итого</span>
+                  <strong id="sum-total">0 ₽</strong>
+                </div>
+                <p class="summary__note">Оплата в студии перед занятием, картой или наличными.</p>
+                <button class="btn-g w-100" type="submit">Подтвердить запись</button>
+                <a class="btn-g btn-g--ghost w-100 mt-2" href="classes.html">Назад к мастер-классам</a>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <!-- Pop-up с правилами (компонент Bootstrap Modal) -->
+  <div class="modal fade" id="rules" tabindex="-1" role="dialog" aria-labelledby="rules-title" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content rules">
+        <div class="modal-header border-0">
+          <h2 class="modal-title" id="rules-title">Правила студии</h2>
+          <button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+        </div>
+        <div class="modal-body">
+          <ol>
+            <li>Приходите за 10 минут до начала, чтобы переодеться и выпить чаю.</li>
+            <li>Перенести или отменить запись можно бесплатно не позднее чем за 24 часа.</li>
+            <li>Готовые изделия хранятся в студии 30 дней после уведомления о готовности.</li>
+            <li>Дети до 13 лет занимаются только на детских мастер-классах.</li>
+            <li>Ваши данные используются только для связи по записи и не передаются третьим лицам.</li>
+          </ol>
+        </div>
+        <div class="modal-footer border-0">
+          <button class="btn-g" type="button" data-bs-dismiss="modal" id="rules-ok">Понятно</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container-g">
+      <div class="footer__top">
+        <div>
+          <a class="logo" href="index.html" aria-label="На главную">
+            <img class="logo__mark" src="img/logo.svg" alt="" width="44" height="44">
+            <span class="logo__text">Глина</span>
+          </a>
+          <p class="footer__about">Студия керамики в центре Петербурга. Учим работать на гончарном круге с нуля с 2019 года.</p>
+        </div>
+        <div>
+          <p class="footer__title">Разделы</p>
+          <ul class="footer__list">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="classes.html">Мастер-классы</a></li>
+            <li><a href="about.html">О студии</a></li>
+            <li><a href="booking.html">Запись</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__title">Контакты</p>
+          <ul class="footer__list">
+            <li>Санкт-Петербург, ул. Гончарная, 12</li>
+            <li><a href="tel:+78125550123">+7 (812) 555-01-23</a></li>
+            <li><a href="mailto:hello@glina-studio.ru">hello@glina-studio.ru</a></li>
+            <li>Ежедневно 10:00–22:00</li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__title">Мы в соцсетях</p>
+          <div class="socials">
+            <a class="social" href="https://vk.com/" target="_blank" rel="noopener" aria-label="ВКонтакте">VK</a>
+            <a class="social" href="https://t.me/" target="_blank" rel="noopener" aria-label="Telegram">TG</a>
+            <a class="social" href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube">YT</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 Студия керамики «Глина». Учебный проект, компания вымышленная.</p>
+        <a href="#top">Наверх ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/classes-data.js"></script>
+  <script src="js/booking.js"></script>
+</body>
+</html>

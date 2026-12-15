@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Студия керамики «Глина» — мастер-классы на гончарном круге в Санкт-Петербурге</title>
+  <meta name="description" content="Мастер-классы по гончарному делу, лепке и росписи керамики в Санкт-Петербурге. Без опыта, группы до 6 человек, обжиг включён.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="css/fonts/manrope-cyrillic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/swiper-bundle.min.css">
+  <link rel="stylesheet" href="css/index.css">
+</head>
+<body class="site page-home">
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__wheel">
+      <div class="loader__pot"></div>
+      <div class="loader__disc"></div>
+    </div>
+    <p class="loader__text">Замешиваем глину…</p>
+  </div>
+  <header class="header" id="top">
+    <div class="container-g header__inner">
+      <a class="logo" href="index.html" aria-label="Студия керамики «Глина», на главную">
+        <img class="logo__mark" src="img/logo.svg" alt="" width="44" height="44">
+        <span class="logo__text">Глина</span>
+      </a>
+      <nav class="nav" aria-label="Основное меню">
+        <ul class="nav__list">
+          <li><a class="nav__link is-active" href="index.html" aria-current="page">Главная</a></li>
+          <li><a class="nav__link" href="classes.html">Мастер-классы</a></li>
+          <li><a class="nav__link" href="about.html">О студии</a></li>
+          <li><a class="nav__link" href="about.html#contacts">Контакты</a></li>
+        </ul>
+        <a class="btn-g" href="booking.html">Записаться</a>
+      </nav>
+      <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Первый экран -->
+    <section class="hero">
+      <div class="container-g hero__inner">
+        <div class="hero__content">
+          <span class="eyebrow">Студия керамики в Петербурге</span>
+          <h1>Почувствуйте форму <em>руками</em></h1>
+          <p class="lead-text">Мастер-классы на гончарном круге для тех, кто никогда не работал с глиной. Два часа тишины, тёплая глина в ладонях и чашка, которую вы сделали сами.</p>
+          <div class="hero__actions">
+            <a class="btn-g" href="classes.html">Выбрать мастер-класс <span class="arrow" aria-hidden="true">→</span></a>
+            <a class="btn-g btn-g--ghost" href="#steps">Как проходит занятие</a>
+          </div>
+          <ul class="hero__stats">
+            <li><strong>1 200+</strong><span>учеников</span></li>
+            <li><strong>4,9</strong><span>средняя оценка</span></li>
+            <li><strong>6</strong><span>человек в группе</span></li>
+          </ul>
+        </div>
+        <div class="hero__media">
+          <div class="hero__circle" aria-hidden="true"></div>
+          <img class="hero__img" src="img/hero.jpg" alt="Руки ученицы формируют чашу на гончарном круге" width="560" height="680">
+          <div class="hero__badge">
+            <span class="hero__badge-num">2,5 ч</span>
+            <span>и ваша первая чаша готова</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section class="features" aria-labelledby="features-title">
+      <h2 class="visually-hidden-g" id="features-title">Преимущества студии</h2>
+      <div class="container-g features__list">
+        <div class="feature reveal">
+          <span class="feature__icon" aria-hidden="true">◎</span>
+          <h3 class="feature__title">Можно без опыта</h3>
+          <p>Мастер покажет каждое движение и поможет центровать глину.</p>
+        </div>
+        <div class="feature reveal">
+          <span class="feature__icon" aria-hidden="true">◍</span>
+          <h3 class="feature__title">Всё включено</h3>
+          <p>Глина, фартук, инструменты, глазурь и обжиг уже в цене.</p>
+        </div>
+        <div class="feature reveal">
+          <span class="feature__icon" aria-hidden="true">◐</span>
+          <h3 class="feature__title">Маленькие группы</h3>
+          <p>Не больше шести человек, у каждого свой круг.</p>
+        </div>
+        <div class="feature reveal">
+          <span class="feature__icon" aria-hidden="true">◒</span>
+          <h3 class="feature__title">Изделие через 2 недели</h3>
+          <p>Обжигаем, глазуруем и сообщаем, когда можно забрать.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Направления -->
+    <section class="section directions" id="directions">
+      <div class="container-g">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Направления</span>
+            <h2>Выберите, с чего начать</h2>
+          </div>
+          <a class="btn-g btn-g--ghost" href="classes.html">Все мастер-классы</a>
+        </div>
+        <div class="directions__list">
+          <a class="direction reveal" href="classes.html#wheel">
+            <img src="img/classes/first-wheel.jpg" alt="Заготовка вазы на гончарном круге" width="440" height="520" loading="lazy">
+            <div class="direction__body">
+              <h3>Гончарный круг</h3>
+              <p>Центровка, вытягивание стенок, первая пиала или кружка.</p>
+              <span class="direction__more">от 3 500 ₽ <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <a class="direction reveal" href="classes.html#hand">
+            <img src="img/classes/hand-building.jpg" alt="Руки в глине лепят изделие вручную" width="440" height="520" loading="lazy">
+            <div class="direction__body">
+              <h3>Ручная лепка</h3>
+              <p>Тарелки, вазы и подсвечники из пласта и жгутов.</p>
+              <span class="direction__more">от 3 000 ₽ <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <a class="direction reveal" href="classes.html#glaze">
+            <img src="img/classes/glaze.jpg" alt="Роспись керамической чашки глазурью" width="440" height="520" loading="lazy">
+            <div class="direction__body">
+              <h3>Роспись и глазурь</h3>
+              <p>Распишите готовую посуду ангобами и глазурями.</p>
+              <span class="direction__more">от 2 500 ₽ <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Слайдер работ учеников (готовый скрипт Swiper) -->
+    <section class="section works">
+      <div class="container-g">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Работы учеников</span>
+            <h2>Это сделали новички</h2>
+          </div>
+          <div class="works__nav">
+            <button class="slider-btn works__prev" type="button" aria-label="Предыдущая работа">←</button>
+            <button class="slider-btn works__next" type="button" aria-label="Следующая работа">→</button>
+          </div>
+        </div>
+      </div>
+      <div class="swiper works__slider">
+        <div class="swiper-wrapper">
+          <figure class="swiper-slide work">
+            <img src="img/works/work-1.jpg" alt="Пиалы с белой глазурью и необработанным низом" width="420" height="500" loading="lazy">
+            <figcaption><strong>Пиала «Молоко»</strong><span>Мария, первое занятие</span></figcaption>
+          </figure>
+          <figure class="swiper-slide work">
+            <img src="img/works/work-2.jpg" alt="Белая кружка ручной работы на деревянном столе" width="420" height="500" loading="lazy">
+            <figcaption><strong>Кружка «Утро»</strong><span>Денис, курс «Гончар с нуля»</span></figcaption>
+          </figure>
+          <figure class="swiper-slide work">
+            <img src="img/works/work-3.jpg" alt="Набор маленьких ваз" width="420" height="500" loading="lazy">
+            <figcaption><strong>Вазочки для сухоцветов</strong><span>Алина, ручная лепка</span></figcaption>
+          </figure>
+          <figure class="swiper-slide work">
+            <img src="img/works/work-4.jpg" alt="Тарелка с синим узором" width="420" height="500" loading="lazy">
+            <figcaption><strong>Тарелка «Невская»</strong><span>Ольга, роспись и глазурь</span></figcaption>
+          </figure>
+          <figure class="swiper-slide work">
+            <img src="img/works/work-5.jpg" alt="Белая кружка с тонкими стенками" width="420" height="500" loading="lazy">
+            <figcaption><strong>Кружка «Тишина»</strong><span>Катя, «Первый круг»</span></figcaption>
+          </figure>
+          <figure class="swiper-slide work">
+            <img src="img/works/work-6.jpg" alt="Голубая миска с белыми звёздами" width="420" height="500" loading="lazy">
+            <figcaption><strong>Миска «Звёзды»</strong><span>Саша, 8 лет</span></figcaption>
+          </figure>
+        </div>
+        <div class="swiper-pagination works__pagination"></div>
+      </div>
+    </section>
+
+    <!-- Как проходит занятие -->
+    <section class="section steps" id="steps">
+      <div class="container-g">
+        <span class="eyebrow">Как это работает</span>
+        <h2>От записи до готовой чашки</h2>
+        <ol class="steps__list">
+          <li class="step reveal">
+            <span class="step__num">01</span>
+            <h3>Выберите мастер-класс</h3>
+            <p>Круг, лепка или роспись: в каталоге описано, что вы сделаете и сколько это займёт.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">02</span>
+            <h3>Запишитесь онлайн</h3>
+            <p>Выберите дату, время и число участников, оставьте контакты.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">03</span>
+            <h3>Получите подтверждение</h3>
+            <p>Сразу увидите номер записи, а за день до занятия мы напомним о нём.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">04</span>
+            <h3>Приходите творить</h3>
+            <p>Через две недели после обжига заберёте своё изделие.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section class="section reviews">
+      <div class="container-g">
+        <span class="eyebrow">Отзывы</span>
+        <h2>Что говорят ученики</h2>
+        <div class="reviews__list">
+          <blockquote class="review reveal">
+            <p>«Думала, что у меня ничего не выйдет, а ушла с пиалой и желанием вернуться. Самые медитативные два часа за год».</p>
+            <footer class="review__author"><span class="avatar" aria-hidden="true">АК</span><span><strong>Анна К.</strong><br>«Первый круг»</span></footer>
+          </blockquote>
+          <blockquote class="review reveal">
+            <p>«Подарил жене сертификат на “Свидание на круге”. Теперь у нас дома две кривые, но очень любимые кружки».</p>
+            <footer class="review__author"><span class="avatar" aria-hidden="true">ИС</span><span><strong>Игорь С.</strong><br>«Свидание на круге»</span></footer>
+          </blockquote>
+          <blockquote class="review reveal">
+            <p>«Прошла курс из восьми занятий. Мастера терпеливые, группа маленькая, всё объясняют по-человечески».</p>
+            <footer class="review__author"><span class="avatar" aria-hidden="true">ЕВ</span><span><strong>Елена В.</strong><br>«Гончар с нуля»</span></footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Призыв к действию -->
+    <section class="cta">
+      <div class="container-g cta__inner reveal">
+        <div>
+          <h2>Подарите себе вечер у гончарного круга</h2>
+          <p>Ближайшие свободные места есть уже на этой неделе.</p>
+        </div>
+        <a class="btn-g btn-g--light" href="booking.html">Записаться на занятие <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container-g">
+      <div class="footer__top">
+        <div>
+          <a class="logo" href="index.html" aria-label="На главную">
+            <img class="logo__mark" src="img/logo.svg" alt="" width="44" height="44">
+            <span class="logo__text">Глина</span>
+          </a>
+          <p class="footer__about">Студия керамики в центре Петербурга. Учим работать на гончарном круге с нуля с 2019 года.</p>
+        </div>
+        <div>
+          <p class="footer__title">Разделы</p>
+          <ul class="footer__list">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="classes.html">Мастер-классы</a></li>
+            <li><a href="about.html">О студии</a></li>
+            <li><a href="booking.html">Запись</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__title">Контакты</p>
+          <ul class="footer__list">
+            <li>Санкт-Петербург, ул. Гончарная, 12</li>
+            <li><a href="tel:+78125550123">+7 (812) 555-01-23</a></li>
+            <li><a href="mailto:hello@glina-studio.ru">hello@glina-studio.ru</a></li>
+            <li>Ежедневно 10:00–22:00</li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__title">Мы в соцсетях</p>
+          <div class="socials">
+            <a class="social" href="https://vk.com/" target="_blank" rel="noopener" aria-label="ВКонтакте">VK</a>
+            <a class="social" href="https://t.me/" target="_blank" rel="noopener" aria-label="Telegram">TG</a>
+            <a class="social" href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube">YT</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 Студия керамики «Глина». Учебный проект, компания вымышленная.</p>
+        <a href="#top">Наверх ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/swiper-bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

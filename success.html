@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Запись подтверждена — студия керамики «Глина»</title>
+  <meta name="description" content="Подтверждение записи на мастер-класс в студии керамики «Глина».">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="css/fonts/manrope-cyrillic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/booking.css">
+</head>
+<body class="site page-success">
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__wheel">
+      <div class="loader__pot"></div>
+      <div class="loader__disc"></div>
+    </div>
+    <p class="loader__text">Замешиваем глину…</p>
+  </div>
+  <header class="header" id="top">
+    <div class="container-g header__inner">
+      <a class="logo" href="index.html" aria-label="Студия керамики «Глина», на главную">
+        <img class="logo__mark" src="img/logo.svg" alt="" width="44" height="44">
+        <span class="logo__text">Глина</span>
+      </a>
+      <nav class="nav" aria-label="Основное меню">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Главная</a></li>
+          <li><a class="nav__link" href="classes.html">Мастер-классы</a></li>
+          <li><a class="nav__link" href="about.html">О студии</a></li>
+          <li><a class="nav__link" href="about.html#contacts">Контакты</a></li>
+        </ul>
+        <a class="btn-g" href="booking.html">Записаться</a>
+      </nav>
+      <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="success">
+    <div class="container-g">
+      <ol class="booking-steps list-unstyled d-flex flex-wrap gap-3 mb-4">
+        <li class="booking-steps__item is-done"><span class="booking-steps__num">1</span> Мастер-класс</li>
+        <li class="booking-steps__item is-done"><span class="booking-steps__num">2</span> Дата и время</li>
+        <li class="booking-steps__item is-done"><span class="booking-steps__num">3</span> Контакты</li>
+        <li class="booking-steps__item is-done"><span class="booking-steps__num">4</span> Подтверждение</li>
+      </ol>
+
+      <div class="card success__card">
+        <div class="row g-0">
+          <div class="col-lg-8 p-4 p-md-5">
+            <svg class="success__icon mb-4" viewBox="0 0 120 120" aria-hidden="true">
+              <circle cx="60" cy="60" r="54" fill="none" stroke="#b8573a" stroke-width="6"/>
+              <path d="M38 62l15 15 30-32" fill="none" stroke="#b8573a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <h1 class="mb-3">Вы записаны!</h1>
+            <p class="lead-text mb-4"><span id="s-name">Спасибо</span>, ждём вас в студии. Письмо с деталями отправлено на <strong id="s-email">вашу почту</strong>.</p>
+            <p class="mb-4">Номер записи: <span class="success__number" id="s-number">ГЛ-000000</span></p>
+
+            <dl class="success__details row g-3 p-4 mb-4">
+              <div class="col-sm-6"><dt>Мастер-класс</dt><dd id="s-class">Первый круг</dd></div>
+              <div class="col-sm-6"><dt>Дата и время</dt><dd id="s-date">—</dd></div>
+              <div class="col-sm-6"><dt>Участников</dt><dd id="s-people">1</dd></div>
+              <div class="col-sm-6"><dt>К оплате в студии</dt><dd id="s-total">3 500 ₽</dd></div>
+            </dl>
+
+            <div class="d-flex flex-wrap gap-3">
+              <button class="btn-g" type="button" id="add-calendar">Добавить в календарь</button>
+              <a class="btn-g btn-g--ghost" href="index.html">На главную</a>
+              <a class="btn-g btn-g--ghost" href="classes.html">Другие мастер-классы</a>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <aside class="success__aside">
+              <h2>Что взять с собой</h2>
+              <ul class="ps-3 mb-4">
+                <li>Удобную одежду, которую не жалко испачкать</li>
+                <li>Резинку для волос</li>
+                <li>Хорошее настроение, остальное у нас</li>
+              </ul>
+              <h2>Как нас найти</h2>
+              <p class="mb-1">ул. Гончарная, 12, вход со двора, 2 этаж</p>
+              <p class="mb-3">5 минут от м. «Площадь Восстания»</p>
+              <p class="mb-0">Изменить запись: <a href="tel:+78125550123">+7 (812) 555-01-23</a></p>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container-g">
+      <div class="footer__top">
+        <div>
+          <a class="logo" href="index.html" aria-label="На главную">
+            <img class="logo__mark" src="img/logo.svg" alt="" width="44" height="44">
+            <span class="logo__text">Глина</span>
+          </a>
+          <p class="footer__about">Студия керамики в центре Петербурга. Учим работать на гончарном круге с нуля с 2019 года.</p>
+        </div>
+        <div>
+          <p class="footer__title">Разделы</p>
+          <ul class="footer__list">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="classes.html">Мастер-классы</a></li>
+            <li><a href="about.html">О студии</a></li>
+            <li><a href="booking.html">Запись</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__title">Контакты</p>
+          <ul class="footer__list">
+            <li>Санкт-Петербург, ул. Гончарная, 12</li>
+            <li><a href="tel:+78125550123">+7 (812) 555-01-23</a></li>
+            <li><a href="mailto:hello@glina-studio.ru">hello@glina-studio.ru</a></li>
+            <li>Ежедневно 10:00–22:00</li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__title">Мы в соцсетях</p>
+          <div class="socials">
+            <a class="social" href="https://vk.com/" target="_blank" rel="noopener" aria-label="ВКонтакте">VK</a>
+            <a class="social" href="https://t.me/" target="_blank" rel="noopener" aria-label="Telegram">TG</a>
+            <a class="social" href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube">YT</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 Студия керамики «Глина». Учебный проект, компания вымышленная.</p>
+        <a href="#top">Наверх ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/success.js"></script>
+</body>
+</html>
